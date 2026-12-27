@@ -1,4 +1,4 @@
-# Machine Learning Capstone Projects
+# Machine Learning  Projects
 
 This repository contains my hands-on projects and practical work as I learn Machine Learning with Python.
 
