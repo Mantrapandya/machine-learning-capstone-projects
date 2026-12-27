@@ -11,11 +11,6 @@ This repository contains my hands-on projects and practical work as I learn Mach
 - Linear Regression model training
 - Model evaluation using R² and Adjusted R²
 
-### 2. Heart Disease Analysis
-- Exploratory Data Analysis (EDA)
-- Statistical summaries and data quality checks
-- Visualizing health-related features and their relationships with heart disease
-- Data preprocessing and feature scaling
 
 ## Learning Resources
 
